@@ -10,7 +10,7 @@
 
 </div>
 
-https://github.com/user-attachments/assets/660f306a-ff91-41b1-b297-40c2ca663781
+https://github.com/user-attachments/assets/521b2d03-4541-4776-9729-3f8c2cbc0530
 
 FlexPlayは洋画やドラマを観ながら英語を学ぶためのAndroidアプリとChrome拡張です。
 
