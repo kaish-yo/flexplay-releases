@@ -10,7 +10,7 @@
 
 </div>
 
-https://github.com/user-attachments/assets/450bdff9-e051-43a4-b99f-bc95db145f7a
+https://github.com/user-attachments/assets/660f306a-ff91-41b1-b297-40c2ca663781
 
 FlexPlayは洋画やドラマを観ながら英語を学ぶためのAndroidアプリとChrome拡張です。
 
@@ -34,7 +34,7 @@ FlexPlayは洋画やドラマを観ながら英語を学ぶためのAndroidア�
 | アプリ | 字幕の作り方 |
 | --- | --- |
 | YouTube | 再生中の音声からAndroidに内蔵の音声認識で字幕を作る |
-| Prime Video | 再生中の音声からAndroidに内蔵の音声認識で字幕を作る（設定で「画面の英語字幕を読み取る」に切り替えられます） |
+| Prime Video | 再生中の音声からAndroidに内蔵の音声認識で字幕を作る（設定で「CC字幕をOCRで読み取る」か「文字起こしAPIを使う」に切り替えられます。「文字起こしAPIを使う」では再生中の音声を設定したAPIへ送ります） |
 | Netflix | 画面に出ている英語字幕をスマホの中で読み取る（Netflixの英語字幕をオンにしてください） |
 | Hulu | 再生中の音声からAndroidに内蔵の音声認識で字幕を作る |
 
@@ -89,7 +89,7 @@ FlexPlayは洋画やドラマを観ながら英語を学ぶためのAndroidア�
 2. Chromeのアドレス欄に`chrome://extensions`と入力して開き、右上の**デベロッパー モード**をオンにします。
 3. **パッケージ化されていない拡張機能を読み込む**を押して、展開したフォルダ（`manifest.json`が入っているフォルダ）を選びます。
 
-   <table><tr><th>PC：Chromeの拡張機能ページ</th></tr><tr><td valign="top" align="center"><img src="images/chrome-extensions.png" width="858" height="161" alt="PC：Chromeの拡張機能ページ"></td></tr></table>
+   <table><tr><th>PC：Chromeの拡張機能ページ</th></tr><tr><td valign="top" align="center"><img src="images/chrome-extensions.png" width="505" height="260" alt="PC：Chromeの拡張機能ページ"></td></tr></table>
 
 4. ツールバーのパズルのアイコンを押し、FlexPlayの**ピン**を押してツールバーに固定します。
 
@@ -102,7 +102,7 @@ Chrome ウェブストアを通さずに配布しているので、Chromeが「�
 - **スマホ**：FlexPlayの「設定」→「API設定」でAPIキーを入力して、「保存して接続確認」を押します。OpenAIを使う場合は送信先（Base URL）と解説モデルを変える必要はありません。
 - **PC**：ツールバーのFlexPlayを押してサイドパネルを開き、「設定」→「語句解説のAPI」でAPIキーを入力して、「接続を確認して保存」を押します。
 
-<table><tr><th>スマホの設定</th><th>PCの設定（サイドパネル）</th></tr><tr><td valign="top" align="center"><img src="images/android-settings.png" width="276" height="560" alt="スマホの設定"></td><td valign="top" align="center"><img src="images/pc-settings.png" width="400" height="560" alt="PCの設定（サイドパネル）"></td></tr></table>
+<table><tr><th>スマホの設定</th><th>PCの設定（サイドパネル）</th></tr><tr><td valign="top" align="center"><img src="images/android-settings.png" width="276" height="560" alt="スマホの設定"></td><td valign="top" align="center"><img src="images/pc-settings.png" width="301" height="560" alt="PCの設定（サイドパネル）"></td></tr></table>
 
 APIキーはスマホでは暗号化してスマホの中に保存し、PCではこのChromeの拡張機能の中だけに保存します。APIキーは同期しません。
 
@@ -119,11 +119,11 @@ APIキーはスマホでは暗号化してスマホの中に保存し、PCでは
 
 ### 字幕を出す
 
-1. FlexPlayのホームで動画アプリを選び、「**ライブ字幕を開始**」を押します。
+1. FlexPlayの下のメニューで「**字幕**」を開き、動画アプリを選んで「**ライブ字幕を開始**」を押します。
 2. 画面の共有について聞かれたら「**画面全体を共有**」を選びます。
 3. 準備ができたら動画アプリに戻って動画を再生します。
 
-<table><tr><th>FlexPlayのホーム</th><th>YouTubeアプリの上のFlexPlayの字幕</th></tr><tr><td valign="top" align="center"><img src="images/android-home.png" width="270" height="546" alt="FlexPlayのホーム"></td><td valign="top" align="center"><img src="images/android-captions.png" width="589" height="546" alt="YouTubeアプリの上のFlexPlayの字幕"></td></tr></table>
+<table><tr><th>FlexPlayの「字幕」の画面</th><th>YouTubeアプリの上のFlexPlayの字幕</th></tr><tr><td valign="top" align="center"><img src="images/android-home.png" width="270" height="546" alt="FlexPlayの「字幕」の画面"></td><td valign="top" align="center"><img src="images/android-captions.png" width="589" height="546" alt="YouTubeアプリの上のFlexPlayの字幕"></td></tr></table>
 
 ### 字幕の操作
 
@@ -134,8 +134,8 @@ APIキーはスマホでは暗号化してスマホの中に保存し、PCでは
 | 下のボタン | 5秒戻す・10秒進む・再生／一時停止 |
 | 上のつまみを**ドラッグ** | 字幕の位置を動かします |
 | 2本指で**つまむ・広げる** | 字幕の高さを変えます |
-| **×**（またはつまみを長押し→閉じる） | 字幕の表示だけを閉じます。字幕づくりは続いているので、ホームの「字幕を再表示」で元に戻せます |
-| ホームか通知の「**字幕取得を終了**」 | 字幕づくりそのものを止めます |
+| **×**（またはつまみを長押し→閉じる） | 字幕の表示だけを閉じます。字幕づくりは続いているので、「字幕」の画面の「字幕を再表示」で元に戻せます |
+| 「字幕」の画面か通知の「**字幕取得を終了**」 | 字幕づくりそのものを止めます |
 
 字幕の背景とボタンの透明度は「設定」で変えられます。
 
@@ -145,7 +145,7 @@ APIキーはスマホでは暗号化してスマホの中に保存し、PCでは
 
 - ブラウザなどで英文を選び、メニューの「**FlexPlayで調べる**」を押します
 - 英文を「共有」からFlexPlayへ送ります
-- FlexPlayのホームの「英文を貼り付けて調べる」に英文を貼り付けます
+- FlexPlayの「単語帳」の「英文を貼り付けて調べる」に英文を貼り付けます
 
 開いた画面で調べたい単語を長押しします。
 
@@ -155,15 +155,21 @@ APIキーはスマホでは暗号化してスマホの中に保存し、PCでは
 
 ### 単語帳
 
-解説の「単語帳に登録」で保存した語彙はホームの「**単語帳**」で見られます。意味と例文と、調べた時の字幕の一文も一緒に表示されます。いらない語彙は「削除」で消せます（同期している場合はほかの端末からも消えます）。
+解説の「単語帳に登録」で保存した語彙は下のメニューの「**単語帳**」で見られます。意味・核心のイメージ・例文が表示され、「詳しく見る」を押すと調べた時の字幕の一文と類語との違いも表示されます。いらない語彙は「削除」で消せます（同期している場合はほかの端末からも消えます）。
 
 <table><tr><th>単語帳</th></tr><tr><td valign="top" align="center"><img src="images/android-vocab.png" width="276" height="560" alt="単語帳"></td></tr></table>
+
+### 復習
+
+下のメニューの「**復習**」で単語帳の語彙をカードで復習できます。カードを押すと答えが表示されます。思い出せたかどうかを「簡単」「普通」「難しい」で答えると、答えに応じて次にその語彙を出す日が決まります。
+
+<table><tr><th>復習カード</th></tr><tr><td valign="top" align="center"><img src="images/android-review.png" width="276" height="560" alt="復習カード"></td></tr></table>
 
 ### ウィジェット
 
 ホーム画面を長押しして「ウィジェット」→「**FlexPlay 単語**」を選んで置きます。ロック画面にも置けます（置き方は機種によって違います）。ウィジェットには登録した語彙の表現・発音・意味・例文が表示されます。「**次へ**」を押すと次の語彙に替わります。一度表示した語彙は30分後・6時間後・1日後・3日後・7日後と間隔を広げてもう一度表示されます。
 
-<table><tr><th>ロック画面のウィジェット</th><th>ホーム画面のウィジェット</th></tr><tr><td valign="top" align="center"><img src="images/android-lockscreen.png" width="349" height="330" alt="ロック画面のウィジェット"></td><td valign="top" align="center"><img src="images/android-widget.png" width="509" height="330" alt="ホーム画面のウィジェット"></td></tr></table>
+<table><tr><th>ロック画面のウィジェット</th><th>ホーム画面のウィジェット</th></tr><tr><td valign="top" align="center"><img src="images/android-lockscreen.png" width="400" height="233" alt="ロック画面のウィジェット"></td><td valign="top" align="center"><img src="images/android-widget.png" width="400" height="315" alt="ホーム画面のウィジェット"></td></tr></table>
 
 ## 使い方（PC）
 
@@ -171,7 +177,7 @@ APIキーはスマホでは暗号化してスマホの中に保存し、PCでは
 
 YouTube・Netflix・Prime Videoで作品を開くと、英語字幕が動画の上に表示され、字幕の一覧が動画の横に表示されます。一覧の行を押すとその場面に移動します。
 
-<table><tr><th>Netflixの英語字幕・日本語訳・字幕の一覧</th></tr><tr><td valign="top" align="center"><img src="images/pc-cap.png" width="859" height="484" alt="Netflixの英語字幕・日本語訳・字幕の一覧"></td></tr></table>
+<table><tr><th>Prime Videoの英語字幕・日本語訳・字幕の一覧</th></tr><tr><td valign="top" align="center"><img src="images/pc-cap.png" width="860" height="484" alt="Prime Videoの英語字幕・日本語訳・字幕の一覧"></td></tr></table>
 
 | 一覧の操作 | できること |
 | --- | --- |
@@ -181,7 +187,7 @@ YouTube・Netflix・Prime Videoで作品を開くと、英語字幕が動画の�
 
 字幕もドラッグして好きな場所に動かせます（動画の外にも置けます）。字幕と一覧の背景の透明度はサイドパネルの「設定」→「字幕の表示」で変えられます。
 
-<table><tr><th>「浮かせる」で左に動かした一覧</th></tr><tr><td valign="top" align="center"><img src="images/pc-float.png" width="760" height="428" alt="「浮かせる」で左に動かした一覧"></td></tr></table>
+<table><tr><th>「浮かせる」で動画の上に浮かせた一覧</th></tr><tr><td valign="top" align="center"><img src="images/pc-float.png" width="760" height="428" alt="「浮かせる」で動画の上に浮かせた一覧"></td></tr></table>
 
 <table><tr><th>「画面に合わせる」で動画の横に並べた一覧</th></tr><tr><td valign="top" align="center"><img src="images/pc-fit.png" width="760" height="428" alt="「画面に合わせる」で動画の横に並べた一覧"></td></tr></table>
 
@@ -197,13 +203,16 @@ YouTube・Netflix・Prime Videoで作品を開くと、英語字幕が動画の�
 | 「訳」 | 日本語訳を並べて表示します（日本語字幕がある作品だけ） |
 | 「−」「＋」 | 再生速度を変えます |
 
-<table><tr><th>単語をクリックした時の解説</th></tr><tr><td valign="top" align="center"><img src="images/pc-explain.png" width="859" height="484" alt="単語をクリックした時の解説"></td></tr></table>
+<table><tr><th>単語をクリックした時の解説</th></tr><tr><td valign="top" align="center"><img src="images/pc-explain.png" width="860" height="484" alt="単語をクリックした時の解説"></td></tr></table>
 
 ### サイドパネル
 
-ツールバーのFlexPlayを押すとサイドパネルが開きます。サイドパネルには**復習カード**（「次へ」で次の語彙）と**単語帳**（「詳しく」で解説、「削除」で削除）と**設定**があります。
+ツールバーのFlexPlayを押すとサイドパネルが開きます。下のタブで「**復習**」「**単語帳**」「**設定**」を切り替えます。
 
-<table><tr><th>サイドパネル（復習カードと単語帳）</th></tr><tr><td valign="top" align="center"><img src="images/pc-sidepanel.png" width="400" height="560" alt="サイドパネル（復習カードと単語帳）"></td></tr></table>
+- **復習**：単語帳の語彙をカードで復習します。Spaceキーで答えを表示し、思い出せたかどうかを「簡単」「普通」「難しい」（1・2・3キー）で答えます。
+- **単語帳**：登録した語彙を見たり削除したりできます。英文を貼り付けて調べることもできます。
+
+<table><tr><th>サイドパネルの「復習」</th><th>サイドパネルの「単語帳」</th></tr><tr><td valign="top" align="center"><img src="images/pc-sidepanel.png" width="301" height="560" alt="サイドパネルの「復習」"></td><td valign="top" align="center"><img src="images/pc-vocab.png" width="301" height="560" alt="サイドパネルの「単語帳」"></td></tr></table>
 
 ## 更新のしかた
 
@@ -249,8 +258,8 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ## データとプライバシー
 
 - FlexPlayの開発者は利用者の情報を集めるサーバーを持っていません。
-- **字幕・音声・画面**は保存も送信もしません（スマホの字幕はAndroidに内蔵の音声認識で作ります）。
-- 外部へ送るのは**語句を調べた時**のその語句と字幕の一文だけです。送り先は利用者が設定したAPIです。
+- **字幕・音声・画面**は保存も送信もしません（スマホの字幕はAndroidに内蔵の音声認識で作ります）。ただしPrime Videoで「文字起こしAPIを使う」を選んだ時は、再生中の音声を設定したAPIへ送ります。
+- 外部へ送るのは**語句を調べた時**のその語句と字幕の一文と、上の「文字起こしAPIを使う」の音声だけです。送り先は利用者が設定したAPIです。
 - **単語帳**はスマホの中（PCではChromeの拡張機能の中）に保存します。同期をオンにすると、自分のGoogleドライブの**FlexPlay専用の非表示の領域**にも保存します。Googleドライブのほかのファイルは読みません。
 
 詳しくは[プライバシーポリシー](https://kaish-yo.github.io/flexplay-site/privacy.html)を参照してください。
